@@ -1,0 +1,6 @@
+{
+  "name": "UGC Ad Studio — AI Content Marketing Workbench",
+  "description": "AI-powered UGC advertising content pack generator, creative strategy engine, and multi-platform short-form script workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
