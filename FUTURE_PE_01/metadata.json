@@ -1,0 +1,6 @@
+{
+  "name": "LocalCopy Studio",
+  "description": "AI Website Copy Generator for local businesses with structured prompt workflows, industry tone adaptation, local SEO packages, and multi-industry test cases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
